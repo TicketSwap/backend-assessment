@@ -44,5 +44,5 @@ When you're finished developing the application and you've committed your work, 
 ## Good luck
 And again if you have any questions, [let us know][contact]!
 
-[contact]: mailto:angele@ticketswap.com
+[contact]: mailto:anna@ticketswap.com
 
